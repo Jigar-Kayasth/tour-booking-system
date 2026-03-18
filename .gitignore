@@ -1,0 +1,79 @@
+# ================================
+# Node.js / Frontend
+# ================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build folders
+dist/
+build/
+
+# Cache
+.cache/
+.next/
+out/
+
+# ================================
+# Environment Variables
+# ================================
+.env
+.env.*
+!.env.example
+
+# ================================
+# Logs
+# ================================
+*.log
+logs/
+
+# ================================
+# PHP / Composer
+# ================================
+vendor/
+composer.lock
+
+# ================================
+# XAMPP / Local Server Files
+# ================================
+*.pid
+*.seed
+
+# ================================
+# IDE / Editor Files
+# ================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ================================
+# OS Generated Files
+# ================================
+.DS_Store
+Thumbs.db
+
+# ================================
+# Temporary Files
+# ================================
+tmp/
+temp/
+*.tmp
+
+# ================================
+# Database / Sensitive Files
+# ================================
+# (Keep your exported database.sql, so do NOT ignore it)
+# Example to ignore other dumps:
+*.sql.gz
+
+# ================================
+# Optional (Uncomment if needed)
+# ================================
+# uploads/
+# public/uploads/
+# storage/
